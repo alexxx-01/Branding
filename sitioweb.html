@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Alexander Studio | Diseñador Gráfico</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+}
+
+body{
+    font-family:'Poppins',sans-serif;
+    background:#f7f1ed;
+    color:#000;
+}
+
+header{
+    background:#5862ec;
+    position:fixed;
+    width:100%;
+    top:0;
+    z-index:1000;
+}
+
+nav{
+    max-width:1200px;
+    margin:auto;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px;
+}
+
+.logo{
+    color:white;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:500;
+    transition:.3s;
+}
+
+nav ul li a:hover{
+    opacity:.7;
+}
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:100px 10%;
+    gap:60px;
+}
+
+.hero-text{
+    flex:1;
+}
+
+.hero-text h1{
+    font-size:65px;
+    color:#5862ec;
+    margin-bottom:20px;
+}
+
+.hero-text p{
+    font-size:20px;
+    line-height:1.8;
+    margin-bottom:30px;
+}
+
+.btn{
+    background:#5862ec;
+    color:white;
+    padding:15px 35px;
+    text-decoration:none;
+    border-radius:10px;
+    display:inline-block;
+}
+
+.hero img{
+    width:450px;
+    border-radius:20px;
+}
+
+section{
+    padding:100px 10%;
+}
+
+.titulo{
+    text-align:center;
+    font-size:42px;
+    color:#5862ec;
+    margin-bottom:50px;
+}
+
+.presentacion{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.presentacion img{
+    width:100%;
+    border-radius:20px;
+}
+
+.presentacion p{
+    font-size:18px;
+    line-height:1.9;
+}
+
+.quien-soy{
+    display:grid;
+    grid-template-columns:400px 1fr;
+    gap:50px;
+    align-items:center;
+}
+
+.quien-soy img{
+    width:100%;
+    border-radius:20px;
+}
+
+.quien-soy p{
+    font-size:18px;
+    line-height:1.9;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,.08);
+}
+
+.card h3{
+    color:#5862ec;
+    margin-bottom:20px;
+    font-size:30px;
+}
+
+.card p{
+    line-height:1.8;
+}
+
+.identidad{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    text-align:center;
+}
+
+.identidad img{
+    width:250px;
+}
+
+.colores{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin-top:50px;
+}
+
+.color{
+    width:180px;
+    height:180px;
+    border-radius:20px;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    font-weight:bold;
+}
+
+.tipografias{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:30px;
+}
+
+.font-card{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+}
+
+.font-card h3{
+    color:#5862ec;
+    margin-bottom:20px;
+}
+
+.muestra{
+    font-size:28px;
+    line-height:1.6;
+}
+
+.galeria{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+}
+
+.galeria img{
+    width:100%;
+    border-radius:20px;
+    transition:.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.03);
+}
+
+.contacto{
+    max-width:700px;
+    margin:auto;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+}
+
+input,textarea{
+    padding:15px;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+
+textarea{
+    resize:none;
+    height:180px;
+}
+
+button{
+    background:#5862ec;
+    color:white;
+    border:none;
+    padding:15px;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+footer{
+    background:#5862ec;
+    color:white;
+    text-align:center;
+    padding:30px;
+    margin-top:80px;
+}
+
+@media(max-width:900px){
+
+.hero,
+.presentacion,
+.quien-soy,
+.cards,
+.identidad,
+.tipografias{
+    grid-template-columns:1fr;
+    display:grid;
+}
+
+.hero{
+    text-align:center;
+}
+
+.hero img{
+    width:100%;
+}
+
+nav ul{
+    display:none;
+}
+
+.hero-text h1{
+    font-size:45px;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">Alexander Studio</div>
+
+<ul>
+<li><a href="#inicio">Inicio</a></li>
+<li><a href="#presentacion">Presentación</a></li>
+<li><a href="#quien">Quién Soy</a></li>
+<li><a href="#misionvision">Misión y Visión</a></li>
+<li><a href="#identidad">Identidad</a></li>
+<li><a href="#tipografias">Tipografías</a></li>
+<li><a href="#merchandising">Merchandising</a></li>
+<li><a href="#redes">Redes</a></li>
+<li><a href="#contacto">Contacto</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero" id="inicio">
+
+<div class="hero-text">
+
+<h1>ALEXANDER STUDIO</h1>
+
+<p>
+Diseño Gráfico • Branding • Diseño Web
+<br><br>
+Transformando ideas en experiencias visuales que conectan con las personas.
+</p>
+
+<a href="#contacto" class="btn">Contáctame</a>
+
+</div>
+
+<img src="banner.jpg" alt="Banner principal">
+
+</section>
+
+<section id="presentacion">
+
+<h2 class="titulo">Presentación</h2>
+
+<div class="presentacion">
+
+<img src="identidad.png" alt="Diseño gráfico">
+
+<p>
+Este Manual de Identidad Visual reúne los elementos gráficos que conforman la identidad de la marca. En él se presentan el logotipo principal, el isotipo, la paleta de colores corporativa, las tipografías oficiales y las normas básicas de aplicación para garantizar una imagen coherente y profesional.
+</p>
+
+</div>
+
+</section>
+
+<section id="quien">
+
+<h2 class="titulo">¿Quién Soy?</h2>
+
+<div class="quien-soy">
+
+<img src="alexander.jpeg" alt="Alexander Torres">
+
+<p>
+Soy Alexander Torres, diseñador gráfico apasionado por la comunicación visual y la creación de soluciones creativas. Me especializo en diseño publicitario, contenido para redes sociales y diseño web, combinando creatividad, profesionalismo y atención al detalle para desarrollar proyectos que transmitan confianza y generen impacto visual.
+</p>
+
+</div>
+
+</section>
+
+<section id="misionvision">
+
+<h2 class="titulo">Misión y Visión</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Misión</h3>
+<p>
+Crear soluciones visuales creativas y profesionales que ayuden a comunicar ideas de manera efectiva, generando confianza e impacto a través del diseño gráfico.
+</p>
+</div>
+
+<div class="card">
+<h3>Visión</h3>
+<p>
+Convertirme en un diseñador gráfico reconocido por la calidad, creatividad y profesionalismo de mis proyectos, aportando valor a marcas y emprendimientos mediante una identidad visual sólida.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="identidad">
+
+<h2 class="titulo">Identidad Visual</h2>
+
+<div class="identidad">
+
+<div>
+<h3>Imagotipo</h3>
+<br>
+<img src="imagotio.jpg" alt="Logo">
+</div>
+
+<div>
+<h3>Isotipo</h3>
+<br>
+<img src="isotipo.jpg" alt="Isotipo">
+</div>
+
+</div>
+
+<div class="colores">
+
+<div class="color" style="background:#5862ec;color:white;">
+#5862EC
+</div>
+
+<div class="color" style="background:#f7f1ed;border:2px solid #ccc;">
+#F7F1ED
+</div>
+
+<div class="color" style="background:black;color:white;">
+#000000
+</div>
+
+</div>
+
+</section>
+
+<section id="tipografias">
+
+<h2 class="titulo">Tipografías</h2>
+
+<div class="tipografias">
+
+<div class="font-card">
+
+<h3>Brunson</h3>
+
+<p class="muestra">
+ABCDEFGHIJKLMNÑOPQRSTUVWXYZ
+<br>
+abcdefghijklmnopqrstuvwxyz
+</p>
+
+</div>
+
+<div class="font-card">
+
+<h3>MADE Tommy Soft</h3>
+
+<p class="muestra">
+ABCDEFGHIJKLMNÑOPQRSTUVWXYZ
+<br>
+abcdefghijklmnopqrstuvwxyz
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section id="merchandising">
+
+<h2 class="titulo">Merchandising</h2>
+
+<div class="galeria">
+
+<img src="merchadising1.jpg">
+<img src="merchadising2.jpg">
+<img src="merchadising3.jpg">
+<img src="merchadising4.jpg">
+
+</div>
+
+</section>
+
+<section id="redes">
+
+<h2 class="titulo">Redes Sociales</h2>
+
+<div class="galeria">
+
+<img src="facebook.png">
+<img src="instagram.png">
+<img src="tiktok.png">
+
+</div>
+
+</section>
+
+<section id="contacto">
+
+<h2 class="titulo">Contacto</h2>
+
+<div class="contacto">
+
+<form>
+
+<input type="text" placeholder="Nombre">
+
+<input type="email" placeholder="Correo electrónico">
+
+<textarea placeholder="Escribe tu mensaje"></textarea>
+
+<button type="submit">
+Enviar mensaje
+</button>
+
+</form>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Alexander Studio | Diseñador Gráfico</p>
+
+</footer>
+
+</body>
+</html>
